@@ -160,27 +160,7 @@ Runs on **http://localhost:5173**
 
 ---
 
-## 🌿 Git Workflow (MANDATORY for all teammates)
 
-```bash
-# 1. Always pull latest main before starting work
-git checkout main
-git pull origin main
-
-# 2. Create / switch to your feature branch
-git checkout -b feature/your-module-name
-
-# 3. Make changes, then commit
-git add .
-git commit -m "feat: Day1 - description of what you did (YourName)"
-
-# 4. Push your branch
-git push origin feature/your-module-name
-
-# 5. Create a Pull Request on GitHub for review
-```
-
----
 
 ## 📚 API Documentation
 
